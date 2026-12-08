@@ -37,7 +37,7 @@
 | 🇺🇸 | **[Novo](https://www.novo.co/)** <br><sub>2019 · New York</sub> | Business banking for US small businesses: ACH, wires, invoicing, reserves, payroll, web and mobile. | 250,000+ small businesses |
 | 🎓 | **Pedagogy** <br><sub>2014 · Ahmedabad</sub> | Adaptive exam prep for JEE and NEET with books from 12 publishers. Acquired by Vedantu. | 500,000+ learners |
 
-<sub>Figures are the products' own published numbers, as listed on [my site](https://kunaldsoni.github.io/).[^figures]</sub>
+<sub>Figures are the products' own published numbers, as listed on [my site](https://kunaldsoni.github.io/).</sub>
 
 </details>
 
@@ -679,10 +679,3 @@ Selenium plus vector embeddings to grade chatbot answers on meaning, not exact t
   Talk to me about <b>payments, remittance, payroll</b> or <b>building products with AI agents</b>.<br>
   The fastest way is <a href="https://www.linkedin.com/in/kunaldsoni/">LinkedIn</a>.
 </p>
-
-> [!TIP]
-> Browsing my repos? Press <kbd>.</kbd> on any of them to open the code in VS Code in your browser, or <kbd>t</kbd> to jump to any file.
-
-<p align="center"><sub>This page rebuilds itself every morning · last refreshed <!-- UPDATED -->08 Dec 2026, 16:33 UTC<!-- /UPDATED --></sub></p>
-
-[^figures]: Product metrics are as published by each company or on my site, and describe the products I worked on, not me alone.

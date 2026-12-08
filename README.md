@@ -31,22 +31,6 @@
 > [!NOTE]
 > **Right now** I'm building cross-border remittance at [Astratech](https://astratech.ae/), the team behind [BOTIM](https://botim.me/) Money: UAE to 150+ countries, 1.5M+ transfers a month.
 
-I started out writing code and test automation, and spent 12 years building payments, banking and edtech products from the first commit. Today my loop is **whiteboard → Jira → AI agents → live to customers**, with teams spread across four continents.
-
-```jsonc
-// POST /v1/transfers  ·  how I'd describe myself as an API call
-{
-  "from":      "Ahmedabad, India",
-  "to":        "Abu Dhabi, UAE",
-  "amount":    "12 years",
-  "purpose":   "Build fintech that moves real money for real people",
-  "corridors": ["Payments", "Remittance", "Payroll", "Merchant acquiring", "Business banking"],
-  "fx_rate":   "idea → production",
-  "fees":      0,
-  "status":    "SETTLED ✓"
-}
-```
-
 <a id="statement"></a>
 
 <picture>

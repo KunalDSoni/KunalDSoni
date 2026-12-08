@@ -17,15 +17,6 @@
   <a href="https://www.linkedin.com/in/kunaldsoni/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=7aa2ff"></a>
 </p>
 
-<p align="center">
-  <a href="#statement">Statement</a> ·
-  <a href="#lab">The Lab</a> ·
-  <a href="#git-log">git log</a> ·
-  <a href="#data">Live data</a> ·
-  <a href="#toolbox">Toolbox</a> ·
-  <a href="#hello">Say hello</a>
-</p>
-
 <a id="statement"></a>
 
 <picture>

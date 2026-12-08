@@ -1,75 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="924" viewBox="0 0 1200 924" role="img" aria-labelledby="t d">
 <title id="t">Career statement</title>
-<desc id="d">Career shown as a settled statement: Astratech BOTIM 2025, Dopay 2022, Mintoak 2021, Novo 2019, Pedagogy 2014, with the scale of each product.</desc>
+<desc id="d">Career shown as a detailed settled statement: Astratech BOTIM 2025, Dopay 2022, Mintoak 2021, Novo 2019 and Pedagogy 2014, with what was built and the scale of each product.</desc>
 <style>
-.mono{font:600 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
-.mute{fill:#8b949e}
 .h{font:800 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#8b949e;letter-spacing:2.5px}
-.cp{font:800 17px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:.5px}
-.memo{font:400 14px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#8b949e}
-.fig{font:800 26px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:-.5px}
+.yr{font:800 16px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#e6edf3}
+.place{font:500 12px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#8b949e}
+.cp{font:800 18px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:.5px}
+.memo{font:600 15px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.det{font:400 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#8b949e}
+.chip{font:600 11.5px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#e6edf3}
+.fig{font:800 32px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:-.5px}
+.unit{font:600 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#8b949e}
 .ok{font:700 11px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#3fe0a5;letter-spacing:1px}
 .tot{font:800 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#e6edf3;letter-spacing:1.5px}
 .pill{animation:pop 4s ease-in-out infinite}
 @keyframes pop{0%,70%,100%{opacity:1}80%{opacity:.35}}
-.scan{animation:scan 5s ease-in-out infinite}
-@keyframes scan{0%{transform:translateY(0);opacity:0}10%{opacity:0.55}90%{opacity:0.55}100%{transform:translateY(300px);opacity:0}}
+.scan{animation:scan 6s ease-in-out infinite}
+@keyframes scan{0%{transform:translateY(0);opacity:0}10%{opacity:0.55}90%{opacity:0.55}100%{transform:translateY(754px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.pill{animation:none}.scan{display:none}}
 </style>
-<rect width="1200" height="470" rx="18" fill="#161b22"/>
-<rect x=".5" y=".5" width="1199" height="469" rx="18" fill="none" stroke="#30363d"/>
+<rect width="1200" height="924" rx="18" fill="#161b22"/>
+<rect x=".5" y=".5" width="1199" height="923" rx="18" fill="none" stroke="#30363d"/>
 <text x="40" y="48" class="h">STATEMENT OF WORK · 2014 → TODAY</text>
 <text x="1160" y="48" text-anchor="end" class="h">ACCOUNT · KUNALDSONI</text>
 <line x1="40" x2="1160" y1="68" y2="68" stroke="#e6edf3" stroke-width="1.5"/>
 <rect class="scan" x="40" y="80" width="1120" height="2" fill="#3fe0a5"/>
 <g>
-<text x="40" y="118" class="mono mute">2025</text>
-<text x="112" y="118" class="cp">ASTRATECH · BOTIM</text>
-<text x="112" y="137" class="memo">Cross-border remittance, 150+ countries</text>
-<text x="780" y="124" text-anchor="end" class="fig">$1.5B+</text>
-<text x="790" y="124" class="mono mute">volume</text>
-<g transform="translate(965 106)"><g class="pill" style="animation-delay:0.25s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
+<text x="40" y="122" class="yr">2025</text>
+<text x="40" y="142" class="place">Abu Dhabi</text>
+<text x="150" y="122" class="cp">ASTRATECH · BOTIM</text>
+<text x="150" y="144" class="memo">Cross-border remittance inside BOTIM, UAE to 150+ countries</text>
+<text x="150" y="164" class="det">Corridors via MoneyGram, TerraPay, Mastercard, Instant Cash and Fawry; cohort pricing;</text>
+<text x="150" y="181" class="det">payout automation, reconciliation and reversals across microservices; Send Now Pay Later.</text>
+<rect x="150" y="190" width="192" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="246" y="206" text-anchor="middle" class="chip">1.5M+ transfers / month</text><rect x="350" y="190" width="192" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="446" y="206" text-anchor="middle" class="chip">Conversion 9.7% → 18.8%</text><rect x="550" y="190" width="163" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="632" y="206" text-anchor="middle" class="chip">Retention 51% → 63%</text><rect x="721" y="190" width="170" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="806" y="206" text-anchor="middle" class="chip">40% less manual work</text>
+<text x="1160" y="134" text-anchor="end" class="fig">$1.5B+</text>
+<text x="1160" y="154" text-anchor="end" class="unit">volume</text>
+<g transform="translate(1068 164)"><g class="pill" style="animation-delay:0.25s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
 <text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
-<line x1="40" x2="1160" y1="151" y2="151" stroke="#30363d" stroke-dasharray="2 4"/>
+<line x1="40" x2="1160" y1="236" y2="236" stroke="#30363d" stroke-dasharray="2 4"/>
 </g><g>
-<text x="40" y="170" class="mono mute">2022</text>
-<text x="112" y="170" class="cp">DOPAY</text>
-<text x="112" y="189" class="memo">Digital payroll + cards for MENA workers</text>
-<text x="780" y="176" text-anchor="end" class="fig">50K+</text>
-<text x="790" y="176" class="mono mute">employees</text>
-<g transform="translate(965 158)"><g class="pill" style="animation-delay:0.60s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
+<text x="40" y="272" class="yr">2022</text>
+<text x="40" y="292" class="place">Abu Dhabi · Cairo</text>
+<text x="150" y="272" class="cp">DOPAY</text>
+<text x="150" y="294" class="memo">Digital payroll and cards for cash-paid workers across MENA</text>
+<text x="150" y="314" class="det">OCR-based KYC onboarding with just a national ID, Mastercard payroll cards,</text>
+<text x="150" y="331" class="det">EarlyPay earned-wage access and 24/7 payouts. A Hub71 fintech, $31.5M raised.</text>
+<rect x="150" y="340" width="148" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="224" y="356" text-anchor="middle" class="chip">5,000+ businesses</text><rect x="306" y="340" width="251" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="432" y="356" text-anchor="middle" class="chip">Central Bank of Egypt regulated</text><rect x="565" y="340" width="74" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="602" y="356" text-anchor="middle" class="chip">PCI DSS</text>
+<text x="1160" y="284" text-anchor="end" class="fig">50K+</text>
+<text x="1160" y="304" text-anchor="end" class="unit">employees</text>
+<g transform="translate(1068 314)"><g class="pill" style="animation-delay:0.60s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
 <text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
-<line x1="40" x2="1160" y1="203" y2="203" stroke="#30363d" stroke-dasharray="2 4"/>
+<line x1="40" x2="1160" y1="386" y2="386" stroke="#30363d" stroke-dasharray="2 4"/>
 </g><g>
-<text x="40" y="222" class="mono mute">2021</text>
-<text x="112" y="222" class="cp">MINTOAK</text>
-<text x="112" y="241" class="memo">Merchant payments for HDFC, SBI, YES Bank</text>
-<text x="780" y="228" text-anchor="end" class="fig">5.1M+</text>
-<text x="790" y="228" class="mono mute">merchants</text>
-<g transform="translate(965 210)"><g class="pill" style="animation-delay:0.95s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
+<text x="40" y="422" class="yr">2021</text>
+<text x="40" y="442" class="place">Mumbai</text>
+<text x="150" y="422" class="cp">MINTOAK</text>
+<text x="150" y="444" class="memo">White-label merchant payments app for India's biggest banks</text>
+<text x="150" y="464" class="det">Runs as HDFC Bank SmartHub Vyapar, and for SBI and YES Bank: UPI, QR, POS and</text>
+<text x="150" y="481" class="det">Soundbox payments, plus digital merchant onboarding with KYC and AML checks.</text>
+<rect x="150" y="490" width="126" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="213" y="506" text-anchor="middle" class="chip">16M+ customers</text><rect x="284" y="490" width="148" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="358" y="506" text-anchor="middle" class="chip">19,000+ pin codes</text><rect x="439" y="490" width="311" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="595" y="506" text-anchor="middle" class="chip">Backed by HDFC Bank and PayPal Ventures</text>
+<text x="1160" y="434" text-anchor="end" class="fig">5.1M+</text>
+<text x="1160" y="454" text-anchor="end" class="unit">merchants</text>
+<g transform="translate(1068 464)"><g class="pill" style="animation-delay:0.95s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
 <text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
-<line x1="40" x2="1160" y1="255" y2="255" stroke="#30363d" stroke-dasharray="2 4"/>
+<line x1="40" x2="1160" y1="536" y2="536" stroke="#30363d" stroke-dasharray="2 4"/>
 </g><g>
-<text x="40" y="274" class="mono mute">2019</text>
-<text x="112" y="274" class="cp">NOVO</text>
-<text x="112" y="293" class="memo">Business banking for US small businesses</text>
-<text x="780" y="280" text-anchor="end" class="fig">250K+</text>
-<text x="790" y="280" class="mono mute">businesses</text>
-<g transform="translate(965 262)"><g class="pill" style="animation-delay:1.30s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
+<text x="40" y="572" class="yr">2019</text>
+<text x="40" y="592" class="place">New York</text>
+<text x="150" y="572" class="cp">NOVO</text>
+<text x="150" y="594" class="memo">Business banking for US small businesses</text>
+<text x="150" y="614" class="det">ACH and wires, invoicing, reserves, payroll and credit in one account,</text>
+<text x="150" y="631" class="det">across web, iOS and Android.</text>
+<rect x="150" y="640" width="111" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="205" y="656" text-anchor="middle" class="chip">Web + mobile</text><rect x="269" y="640" width="185" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="361" y="656" text-anchor="middle" class="chip">QuickBooks integration</text>
+<text x="1160" y="584" text-anchor="end" class="fig">250K+</text>
+<text x="1160" y="604" text-anchor="end" class="unit">businesses</text>
+<g transform="translate(1068 614)"><g class="pill" style="animation-delay:1.30s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
 <text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
-<line x1="40" x2="1160" y1="307" y2="307" stroke="#30363d" stroke-dasharray="2 4"/>
+<line x1="40" x2="1160" y1="686" y2="686" stroke="#30363d" stroke-dasharray="2 4"/>
 </g><g>
-<text x="40" y="326" class="mono mute">2014</text>
-<text x="112" y="326" class="cp">PEDAGOGY</text>
-<text x="112" y="345" class="memo">JEE/NEET exam prep · acquired by Vedantu</text>
-<text x="780" y="332" text-anchor="end" class="fig">500K+</text>
-<text x="790" y="332" class="mono mute">learners</text>
-<g transform="translate(965 314)"><g class="pill" style="animation-delay:1.65s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
+<text x="40" y="722" class="yr">2014</text>
+<text x="40" y="742" class="place">Ahmedabad</text>
+<text x="150" y="722" class="cp">PEDAGOGY</text>
+<text x="150" y="744" class="memo">Adaptive exam prep for India's JEE and NEET students</text>
+<text x="150" y="764" class="det">Exam-prep books from 12 publishers in one app, with adaptive practice,</text>
+<text x="150" y="781" class="det">custom tests and flashcards.</text>
+<rect x="150" y="790" width="163" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="231" y="806" text-anchor="middle" class="chip">Acquired by Vedantu</text><rect x="321" y="790" width="96" height="24" rx="12" fill="#0d1117" stroke="#30363d"/><text x="369" y="806" text-anchor="middle" class="chip">$400K seed</text>
+<text x="1160" y="734" text-anchor="end" class="fig">500K+</text>
+<text x="1160" y="754" text-anchor="end" class="unit">learners</text>
+<g transform="translate(1068 764)"><g class="pill" style="animation-delay:1.65s"><rect width="92" height="24" rx="12" fill="#3fe0a5" fill-opacity=".14" stroke="#3fe0a5" stroke-opacity=".55"/>
 <text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
-<line x1="40" x2="1160" y1="359" y2="359" stroke="#30363d" stroke-dasharray="2 4"/>
+<line x1="40" x2="1160" y1="836" y2="836" stroke="#30363d" stroke-dasharray="2 4"/>
 </g>
-<line x1="40" x2="1160" y1="392" y2="392" stroke="#e6edf3" stroke-width="1.5"/>
-<line x1="40" x2="1160" y1="396" y2="396" stroke="#e6edf3" stroke-width="1.5"/>
-<text x="40" y="432" class="tot">CLOSING BALANCE</text>
-<text x="1160" y="432" text-anchor="end" class="tot"><tspan fill="#3fe0a5">12 YRS</tspan> · <tspan fill="#ffb547">4 FINTECHS + 1 EDTECH</tspan> · <tspan fill="#7aa2ff">250+ RELEASES</tspan> · 4 CONTINENTS</text>
+<line x1="40" x2="1160" y1="846" y2="846" stroke="#e6edf3" stroke-width="1.5"/>
+<line x1="40" x2="1160" y1="850" y2="850" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="40" y="890" class="tot">CLOSING BALANCE</text>
+<text x="1160" y="890" text-anchor="end" class="tot"><tspan fill="#3fe0a5">12 YRS</tspan> · <tspan fill="#ffb547">4 FINTECHS + 1 EDTECH</tspan> · <tspan fill="#7aa2ff">250+ RELEASES</tspan> · 4 CONTINENTS</text>
 </svg>

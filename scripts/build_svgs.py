@@ -100,59 +100,89 @@ def header(t):
 </svg>'''
 
 # ---------------------------------------------------------------- ledger
-ROWS = [  # year, counterparty, memo, figure, unit
-    ("2025", "ASTRATECH · BOTIM", "Cross-border remittance, 150+ countries", "$1.5B+", "volume"),
-    ("2022", "DOPAY", "Digital payroll + cards for MENA workers", "50K+", "employees"),
-    ("2021", "MINTOAK", "Merchant payments for HDFC, SBI, YES Bank", "5.1M+", "merchants"),
-    ("2019", "NOVO", "Business banking for US small businesses", "250K+", "businesses"),
-    ("2014", "PEDAGOGY", "JEE/NEET exam prep · acquired by Vedantu", "500K+", "learners"),
+ROWS = [  # year, place, counterparty, memo, (detail lines), figure, unit, chips
+    ("2025", "Abu Dhabi", "ASTRATECH · BOTIM", "Cross-border remittance inside BOTIM, UAE to 150+ countries",
+     ("Corridors via MoneyGram, TerraPay, Mastercard, Instant Cash and Fawry; cohort pricing;",
+      "payout automation, reconciliation and reversals across microservices; Send Now Pay Later."),
+     "$1.5B+", "volume", ("1.5M+ transfers / month", "Conversion 9.7% → 18.8%", "Retention 51% → 63%", "40% less manual work")),
+    ("2022", "Abu Dhabi · Cairo", "DOPAY", "Digital payroll and cards for cash-paid workers across MENA",
+     ("OCR-based KYC onboarding with just a national ID, Mastercard payroll cards,",
+      "EarlyPay earned-wage access and 24/7 payouts. A Hub71 fintech, $31.5M raised."),
+     "50K+", "employees", ("5,000+ businesses", "Central Bank of Egypt regulated", "PCI DSS")),
+    ("2021", "Mumbai", "MINTOAK", "White-label merchant payments app for India's biggest banks",
+     ("Runs as HDFC Bank SmartHub Vyapar, and for SBI and YES Bank: UPI, QR, POS and",
+      "Soundbox payments, plus digital merchant onboarding with KYC and AML checks."),
+     "5.1M+", "merchants", ("16M+ customers", "19,000+ pin codes", "Backed by HDFC Bank and PayPal Ventures")),
+    ("2019", "New York", "NOVO", "Business banking for US small businesses",
+     ("ACH and wires, invoicing, reserves, payroll and credit in one account,",
+      "across web, iOS and Android."),
+     "250K+", "businesses", ("Web + mobile", "QuickBooks integration")),
+    ("2014", "Ahmedabad", "PEDAGOGY", "Adaptive exam prep for India's JEE and NEET students",
+     ("Exam-prep books from 12 publishers in one app, with adaptive practice,",
+      "custom tests and flashcards."),
+     "500K+", "learners", ("Acquired by Vedantu", "$400K seed")),
 ]
+ROW_H = 150
 
 
 def ledger(t):
     rows = []
-    for i, (yr, cp, memo, fig, unit) in enumerate(ROWS):
-        y = 118 + i * 52
-        delay = 0.25 + i * 0.35
+    for i, (yr, place, cp, memo, details, fig, unit, chips) in enumerate(ROWS):
+        y = 104 + i * ROW_H
+        chip_svg, cx = [], 150
+        for c in chips:
+            w = len(c) * 7.4 + 22
+            chip_svg.append(f'<rect x="{cx:.0f}" y="{y+86}" width="{w:.0f}" height="24" rx="12" fill="{t["bg"]}" stroke="{t["line"]}"/>'
+                            f'<text x="{cx + w/2:.0f}" y="{y+102}" text-anchor="middle" class="chip">{esc(c)}</text>')
+            cx += w + 8
         rows.append(f'''<g>
-<text x="40" y="{y}" class="mono mute">{yr}</text>
-<text x="112" y="{y}" class="cp">{esc(cp)}</text>
-<text x="112" y="{y+19}" class="memo">{esc(memo)}</text>
-<text x="780" y="{y+6}" text-anchor="end" class="fig">{fig}</text>
-<text x="790" y="{y+6}" class="mono mute">{unit}</text>
-<g transform="translate(965 {y-12})"><g class="pill" style="animation-delay:{delay:.2f}s"><rect width="92" height="24" rx="12" fill="{t["a"]}" fill-opacity=".14" stroke="{t["a"]}" stroke-opacity=".55"/>
+<text x="40" y="{y+18}" class="yr">{yr}</text>
+<text x="40" y="{y+38}" class="place">{esc(place)}</text>
+<text x="150" y="{y+18}" class="cp">{esc(cp)}</text>
+<text x="150" y="{y+40}" class="memo">{esc(memo)}</text>
+<text x="150" y="{y+60}" class="det">{esc(details[0])}</text>
+<text x="150" y="{y+77}" class="det">{esc(details[1])}</text>
+{"".join(chip_svg)}
+<text x="1160" y="{y+30}" text-anchor="end" class="fig">{fig}</text>
+<text x="1160" y="{y+50}" text-anchor="end" class="unit">{unit}</text>
+<g transform="translate(1068 {y+60})"><g class="pill" style="animation-delay:{0.25 + i*0.35:.2f}s"><rect width="92" height="24" rx="12" fill="{t["a"]}" fill-opacity=".14" stroke="{t["a"]}" stroke-opacity=".55"/>
 <text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
-<line x1="40" x2="1160" y1="{y+33}" y2="{y+33}" stroke="{t["line"]}" stroke-dasharray="2 4"/>
+<line x1="40" x2="1160" y1="{y+ROW_H-18}" y2="{y+ROW_H-18}" stroke="{t["line"]}" stroke-dasharray="2 4"/>
 </g>''')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="t d">
+    foot = 104 + len(ROWS) * ROW_H
+    h = foot + 70
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{h}" viewBox="0 0 1200 {h}" role="img" aria-labelledby="t d">
 <title id="t">Career statement</title>
-<desc id="d">Career shown as a settled statement: Astratech BOTIM 2025, Dopay 2022, Mintoak 2021, Novo 2019, Pedagogy 2014, with the scale of each product.</desc>
+<desc id="d">Career shown as a detailed settled statement: Astratech BOTIM 2025, Dopay 2022, Mintoak 2021, Novo 2019 and Pedagogy 2014, with what was built and the scale of each product.</desc>
 <style>
-.mono{{font:600 13px {MONO}}}
-.mute{{fill:{t["mute"]}}}
 .h{{font:800 13px {MONO};fill:{t["mute"]};letter-spacing:2.5px}}
-.cp{{font:800 17px {SANS};fill:{t["ink"]};letter-spacing:.5px}}
-.memo{{font:400 14px {SANS};fill:{t["mute"]}}}
-.fig{{font:800 26px {SANS};fill:{t["ink"]};letter-spacing:-.5px}}
+.yr{{font:800 16px {MONO};fill:{t["ink"]}}}
+.place{{font:500 12px {SANS};fill:{t["mute"]}}}
+.cp{{font:800 18px {SANS};fill:{t["ink"]};letter-spacing:.5px}}
+.memo{{font:600 15px {SANS};fill:{t["ink"]}}}
+.det{{font:400 13.5px {SANS};fill:{t["mute"]}}}
+.chip{{font:600 11.5px {MONO};fill:{t["ink"]}}}
+.fig{{font:800 32px {SANS};fill:{t["ink"]};letter-spacing:-.5px}}
+.unit{{font:600 13px {MONO};fill:{t["mute"]}}}
 .ok{{font:700 11px {MONO};fill:{t["a"]};letter-spacing:1px}}
 .tot{{font:800 15px {MONO};fill:{t["ink"]};letter-spacing:1.5px}}
 .pill{{animation:pop 4s ease-in-out infinite}}
 @keyframes pop{{0%,70%,100%{{opacity:1}}80%{{opacity:.35}}}}
-.scan{{animation:scan 5s ease-in-out infinite}}
-@keyframes scan{{0%{{transform:translateY(0);opacity:0}}10%{{opacity:{t["glow"]}}}90%{{opacity:{t["glow"]}}}100%{{transform:translateY(300px);opacity:0}}}}
+.scan{{animation:scan 6s ease-in-out infinite}}
+@keyframes scan{{0%{{transform:translateY(0);opacity:0}}10%{{opacity:{t["glow"]}}}90%{{opacity:{t["glow"]}}}100%{{transform:translateY({foot-100}px);opacity:0}}}}
 @media (prefers-reduced-motion:reduce){{.pill{{animation:none}}.scan{{display:none}}}}
 </style>
-<rect width="1200" height="470" rx="18" fill="{t["panel"]}"/>
-<rect x=".5" y=".5" width="1199" height="469" rx="18" fill="none" stroke="{t["line"]}"/>
+<rect width="1200" height="{h}" rx="18" fill="{t["panel"]}"/>
+<rect x=".5" y=".5" width="1199" height="{h-1}" rx="18" fill="none" stroke="{t["line"]}"/>
 <text x="40" y="48" class="h">STATEMENT OF WORK · 2014 → TODAY</text>
 <text x="1160" y="48" text-anchor="end" class="h">ACCOUNT · KUNALDSONI</text>
 <line x1="40" x2="1160" y1="68" y2="68" stroke="{t["ink"]}" stroke-width="1.5"/>
 <rect class="scan" x="40" y="80" width="1120" height="2" fill="{t["a"]}"/>
 {"".join(rows)}
-<line x1="40" x2="1160" y1="392" y2="392" stroke="{t["ink"]}" stroke-width="1.5"/>
-<line x1="40" x2="1160" y1="396" y2="396" stroke="{t["ink"]}" stroke-width="1.5"/>
-<text x="40" y="432" class="tot">CLOSING BALANCE</text>
-<text x="1160" y="432" text-anchor="end" class="tot"><tspan fill="{t["a"]}">12 YRS</tspan> · <tspan fill="{t["b"]}">4 FINTECHS + 1 EDTECH</tspan> · <tspan fill="{t["c"]}">250+ RELEASES</tspan> · 4 CONTINENTS</text>
+<line x1="40" x2="1160" y1="{foot-8}" y2="{foot-8}" stroke="{t["ink"]}" stroke-width="1.5"/>
+<line x1="40" x2="1160" y1="{foot-4}" y2="{foot-4}" stroke="{t["ink"]}" stroke-width="1.5"/>
+<text x="40" y="{foot+36}" class="tot">CLOSING BALANCE</text>
+<text x="1160" y="{foot+36}" text-anchor="end" class="tot"><tspan fill="{t["a"]}">12 YRS</tspan> · <tspan fill="{t["b"]}">4 FINTECHS + 1 EDTECH</tspan> · <tspan fill="{t["c"]}">250+ RELEASES</tspan> · 4 CONTINENTS</text>
 </svg>'''
 
 # ---------------------------------------------------------------- divider

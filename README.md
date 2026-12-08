@@ -26,9 +26,6 @@
   <a href="#hello">Say hello</a>
 </p>
 
-> [!NOTE]
-> **Right now** I'm building cross-border remittance at [Astratech](https://astratech.ae/), the team behind [BOTIM](https://botim.me/) Money: UAE to 150+ countries, 1.5M+ transfers a month.
-
 <a id="statement"></a>
 
 <picture>

@@ -78,11 +78,11 @@ I started out writing code and test automation, and spent 12 years building paym
 
 The customer sees exactly what lands on the other side before paying:
 
-$$
+```math
 \text{payout} = \left(\text{amount} - \text{fee}\right) \times r_{\text{FX}} \times \left(1 - m_{\text{cohort}}\right)
-$$
+```
 
-where $r_{\text{FX}}$ is the live corridor rate and $m_{\text{cohort}}$ is the margin after cohort pricing rules (cashback, fee waivers, better FX for repeat senders). Getting $m_{\text{cohort}}$ right is how conversion went from $9.7\%$ to $18.8\%$.
+where $r_{\text{FX}}$ is the live corridor rate and $m_{\text{cohort}}$ is the margin after cohort pricing rules (cashback, fee waivers, better FX for repeat senders). Getting $m_{\text{cohort}}$ right is how conversion went from **9.7%** to **18.8%**.
 
 </details>
 

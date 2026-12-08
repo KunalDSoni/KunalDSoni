@@ -682,7 +682,7 @@ Selenium plus vector embeddings to grade chatbot answers on meaning, not exact t
 | 🟪 | [**igsef**](https://github.com/KunalDSoni/igsef) | Website for Indo-Global Skills & Edu Foundation, built with Astro. | 15 days ago |
 | 🟧 | [**rapidloans**](https://github.com/KunalDSoni/rapidloans) | Site for a banking correspondent bringing microloans to rural India. | 1 month ago |
 | 🟦 | [**Spartan**](https://github.com/KunalDSoni/Spartan) | OpenSale: sales CRM with AI lead scoring, a RAG copilot and follow-up automation. | 3 months ago |
-| 🟧 | [**diligenceos-demo**](https://github.com/KunalDSoni/diligenceos-demo) | Multi-region site for a bookkeeping and accounting firm. | 3 months ago |
+| 🟧 | [**diligenceos-demo**](https://github.com/KunalDSoni/diligenceos-demo) | DiligenceOS - Bookkeeping & Accounting Services Demo Website | 3 months ago |
 <!-- SHIPPING:END -->
 
 <picture>
@@ -795,6 +795,6 @@ gitGraph
 > [!TIP]
 > Browsing my repos? Press <kbd>.</kbd> on any of them to open the code in VS Code in your browser, or <kbd>t</kbd> to jump to any file.
 
-<p align="center"><sub>This page rebuilds itself every morning · last refreshed <!-- UPDATED -->08 Dec 2026, 16:16 UTC<!-- /UPDATED --></sub></p>
+<p align="center"><sub>This page rebuilds itself every morning · last refreshed <!-- UPDATED -->08 Dec 2026, 16:27 UTC<!-- /UPDATED --></sub></p>
 
 [^figures]: Product metrics are as published by each company or on my site, and describe the products I worked on, not me alone.

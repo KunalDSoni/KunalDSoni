@@ -16,7 +16,6 @@
 <p align="center">
   <a href="https://kunaldsoni.github.io/"><img alt="Website" src="https://img.shields.io/badge/kunaldsoni.github.io-0d1117?style=for-the-badge&logo=githubpages&logoColor=3fe0a5"></a>
   <a href="https://www.linkedin.com/in/kunaldsoni/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=7aa2ff"></a>
-  <a href="https://kunaldsoni.github.io/Kunal-D-Soni-CV.pdf"><img alt="CV" src="https://img.shields.io/badge/Download_CV-0d1117?style=for-the-badge&logo=readdotcv&logoColor=ffb547"></a>
 </p>
 
 <p align="center">

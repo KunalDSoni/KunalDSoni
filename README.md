@@ -9,7 +9,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Kunal D Soni. Fintech product and engineering leader. Money moving from Abu Dhabi to the corridors I've built for." src="./assets/header-dark.svg" width="100%">
+  <img alt="Kunal D Soni. Money moving from Abu Dhabi to the corridors I've built for." src="./assets/header-dark.svg" width="100%">
 </picture>
 
 <p align="center">

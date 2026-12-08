@@ -60,7 +60,7 @@ def header(t):
     tick = esc(TICKER * 2)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
 <title id="t">Kunal D Soni</title>
-<desc id="d">Fintech product and engineering leader. Animated map of money moving from Abu Dhabi to the corridors Kunal has built for, with a ticker of product metrics.</desc>
+<desc id="d">Animated map of money moving from Abu Dhabi to the corridors Kunal has built for, with a ticker of product metrics.</desc>
 <style>
 .city{{font:600 10px {MONO};fill:{t["mute"]};letter-spacing:1.5px}}
 .name{{font:800 54px {SANS};fill:{t["ink"]};letter-spacing:-1.5px}}
@@ -85,9 +85,8 @@ def header(t):
 <circle cx="{hx}" cy="{hy}" r="6" fill="{t["a"]}"/>
 <text x="{hx}" y="{hy+24}" text-anchor="middle" class="tag" fill="{t["a"]}">ABU DHABI · HQ</text>
 <rect x="0" y="262" width="1200" height="138" fill="{t["bg"]}" fill-opacity=".92"/>
-<text x="40" y="320" class="name">Kunal D Soni</text>
-<text x="44" y="350" class="role">Fintech product &amp; engineering leader · 12 years · 4 fintechs and 1 edtech built from scratch</text>
-<g transform="translate(905 302)">
+<text x="40" y="333" class="name">Kunal D Soni</text>
+<g transform="translate(905 299)">
 <rect width="255" height="30" rx="15" fill="{t["panel"]}" stroke="{t["line"]}"/>
 <circle class="blink" cx="20" cy="15" r="5" fill="{t["a"]}"/>
 <text x="34" y="19.5" class="tag" fill="{t["ink"]}">NOW · ASTRATECH / BOTIM</text>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="t d">
+<title id="t">Career statement</title>
+<desc id="d">Career shown as a settled statement: Astratech BOTIM 2025, Dopay 2022, Mintoak 2021, Novo 2019, Pedagogy 2014, with the scale of each product.</desc>
+<style>
+.mono{font:600 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.mute{fill:#59636e}
+.h{font:800 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#59636e;letter-spacing:2.5px}
+.cp{font:800 17px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328;letter-spacing:.5px}
+.memo{font:400 14px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#59636e}
+.fig{font:800 26px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328;letter-spacing:-.5px}
+.ok{font:700 11px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#0a8a5f;letter-spacing:1px}
+.tot{font:800 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#1f2328;letter-spacing:1.5px}
+.pill{animation:pop 4s ease-in-out infinite}
+@keyframes pop{0%,70%,100%{opacity:1}80%{opacity:.35}}
+.scan{animation:scan 5s ease-in-out infinite}
+@keyframes scan{0%{transform:translateY(0);opacity:0}10%{opacity:0.25}90%{opacity:0.25}100%{transform:translateY(300px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.pill{animation:none}.scan{display:none}}
+</style>
+<rect width="1200" height="470" rx="18" fill="#f6f8fa"/>
+<rect x=".5" y=".5" width="1199" height="469" rx="18" fill="none" stroke="#d0d7de"/>
+<text x="40" y="48" class="h">STATEMENT OF WORK · 2014 → TODAY</text>
+<text x="1160" y="48" text-anchor="end" class="h">ACCOUNT · KUNALDSONI</text>
+<line x1="40" x2="1160" y1="68" y2="68" stroke="#1f2328" stroke-width="1.5"/>
+<rect class="scan" x="40" y="80" width="1120" height="2" fill="#0a8a5f"/>
+<g>
+<text x="40" y="118" class="mono mute">2025</text>
+<text x="112" y="118" class="cp">ASTRATECH · BOTIM</text>
+<text x="112" y="137" class="memo">Cross-border remittance, 150+ countries</text>
+<text x="780" y="124" text-anchor="end" class="fig">$1.5B+</text>
+<text x="790" y="124" class="mono mute">volume</text>
+<g transform="translate(965 106)"><g class="pill" style="animation-delay:0.25s"><rect width="92" height="24" rx="12" fill="#0a8a5f" fill-opacity=".14" stroke="#0a8a5f" stroke-opacity=".55"/>
+<text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
+<line x1="40" x2="1160" y1="151" y2="151" stroke="#d0d7de" stroke-dasharray="2 4"/>
+</g><g>
+<text x="40" y="170" class="mono mute">2022</text>
+<text x="112" y="170" class="cp">DOPAY</text>
+<text x="112" y="189" class="memo">Digital payroll + cards for MENA workers</text>
+<text x="780" y="176" text-anchor="end" class="fig">50K+</text>
+<text x="790" y="176" class="mono mute">employees</text>
+<g transform="translate(965 158)"><g class="pill" style="animation-delay:0.60s"><rect width="92" height="24" rx="12" fill="#0a8a5f" fill-opacity=".14" stroke="#0a8a5f" stroke-opacity=".55"/>
+<text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
+<line x1="40" x2="1160" y1="203" y2="203" stroke="#d0d7de" stroke-dasharray="2 4"/>
+</g><g>
+<text x="40" y="222" class="mono mute">2021</text>
+<text x="112" y="222" class="cp">MINTOAK</text>
+<text x="112" y="241" class="memo">Merchant payments for HDFC, SBI, YES Bank</text>
+<text x="780" y="228" text-anchor="end" class="fig">5.1M+</text>
+<text x="790" y="228" class="mono mute">merchants</text>
+<g transform="translate(965 210)"><g class="pill" style="animation-delay:0.95s"><rect width="92" height="24" rx="12" fill="#0a8a5f" fill-opacity=".14" stroke="#0a8a5f" stroke-opacity=".55"/>
+<text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
+<line x1="40" x2="1160" y1="255" y2="255" stroke="#d0d7de" stroke-dasharray="2 4"/>
+</g><g>
+<text x="40" y="274" class="mono mute">2019</text>
+<text x="112" y="274" class="cp">NOVO</text>
+<text x="112" y="293" class="memo">Business banking for US small businesses</text>
+<text x="780" y="280" text-anchor="end" class="fig">250K+</text>
+<text x="790" y="280" class="mono mute">businesses</text>
+<g transform="translate(965 262)"><g class="pill" style="animation-delay:1.30s"><rect width="92" height="24" rx="12" fill="#0a8a5f" fill-opacity=".14" stroke="#0a8a5f" stroke-opacity=".55"/>
+<text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
+<line x1="40" x2="1160" y1="307" y2="307" stroke="#d0d7de" stroke-dasharray="2 4"/>
+</g><g>
+<text x="40" y="326" class="mono mute">2014</text>
+<text x="112" y="326" class="cp">PEDAGOGY</text>
+<text x="112" y="345" class="memo">JEE/NEET exam prep · acquired by Vedantu</text>
+<text x="780" y="332" text-anchor="end" class="fig">500K+</text>
+<text x="790" y="332" class="mono mute">learners</text>
+<g transform="translate(965 314)"><g class="pill" style="animation-delay:1.65s"><rect width="92" height="24" rx="12" fill="#0a8a5f" fill-opacity=".14" stroke="#0a8a5f" stroke-opacity=".55"/>
+<text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
+<line x1="40" x2="1160" y1="359" y2="359" stroke="#d0d7de" stroke-dasharray="2 4"/>
+</g>
+<line x1="40" x2="1160" y1="392" y2="392" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="40" x2="1160" y1="396" y2="396" stroke="#1f2328" stroke-width="1.5"/>
+<text x="40" y="432" class="tot">CLOSING BALANCE</text>
+<text x="1160" y="432" text-anchor="end" class="tot"><tspan fill="#0a8a5f">12 YRS</tspan> · <tspan fill="#c25e00">4 FINTECHS + 1 EDTECH</tspan> · <tspan fill="#3a5bd9">250+ RELEASES</tspan> · 4 CONTINENTS</text>
+</svg>

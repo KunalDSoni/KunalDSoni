@@ -86,10 +86,10 @@ def header(t):
 <text x="{hx}" y="{hy+24}" text-anchor="middle" class="tag" fill="{t["a"]}">ABU DHABI · HQ</text>
 <rect x="0" y="262" width="1200" height="138" fill="{t["bg"]}" fill-opacity=".92"/>
 <text x="40" y="333" class="name">Kunal D Soni</text>
-<g transform="translate(905 299)">
-<rect width="255" height="30" rx="15" fill="{t["panel"]}" stroke="{t["line"]}"/>
+<g transform="translate(870 299)">
+<rect width="290" height="30" rx="15" fill="{t["panel"]}" stroke="{t["line"]}"/>
 <circle class="blink" cx="20" cy="15" r="5" fill="{t["a"]}"/>
-<text x="34" y="19.5" class="tag" fill="{t["ink"]}">NOW · ASTRATECH / BOTIM</text>
+<text x="34" y="19.5" class="tag" fill="{t["ink"]}">OPEN TO NEW OPPORTUNITIES</text>
 </g>
 <clipPath id="c"><rect x="0" y="366" width="1200" height="34"/></clipPath>
 <g clip-path="url(#c)">

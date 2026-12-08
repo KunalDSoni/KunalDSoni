@@ -3,7 +3,6 @@
     assets/*.svg            hand-built animated artwork (scripts/build_svgs.py), light + dark
     assets/allocation-*.svg rebuilt daily from the GitHub API (scripts/build_live.py)
     assets/skyline.stl      my last year of contributions as a 3D model, rebuilt daily
-    "Shipping now"          rewritten every morning (scripts/update_readme.py)
   Everything runs from .github/workflows/refresh.yml. Say hi on LinkedIn: in/kunaldsoni
 -->
 
@@ -21,7 +20,6 @@
 <p align="center">
   <a href="#statement">Statement</a> ·
   <a href="#lab">The Lab</a> ·
-  <a href="#shipping">Shipping now</a> ·
   <a href="#git-log">git log</a> ·
   <a href="#data">Live data</a> ·
   <a href="#toolbox">Toolbox</a> ·
@@ -652,22 +650,6 @@ Selenium plus vector embeddings to grade chatbot answers on meaning, not exact t
 - [x] Rapid Loans: live at [rapidloans.ai](https://rapidloans.ai/)
 - [x] DiligenceOS: live at [dosacc.com](https://dosacc.com/)
 
-<a id="shipping"></a>
-
-#### 🚀 Shipping now
-<sub>Pulled from my public repos by a GitHub Action every morning.</sub>
-
-<!-- SHIPPING:START -->
-| | Repo | What it is | Last push |
-| :-: | --- | --- | --- |
-| 🟧 | [**KunalDSoni.github.io**](https://github.com/KunalDSoni/KunalDSoni.github.io) · [live ↗](https://kunaldsoni.github.io/) | My personal site: 12 years of fintech, and the Lab of products I built with AI. | today |
-| 🟧 | [**Modernharvest**](https://github.com/KunalDSoni/Modernharvest) · [live ↗](https://modernharvest.in/) | Kesar mango brand: Wix site scraped with Playwright, rebuilt as static HTML. | 14 days ago |
-| 🟪 | [**igsef**](https://github.com/KunalDSoni/igsef) | Website for Indo-Global Skills & Edu Foundation, built with Astro. | 15 days ago |
-| 🟧 | [**rapidloans**](https://github.com/KunalDSoni/rapidloans) | Site for a banking correspondent bringing microloans to rural India. | 1 month ago |
-| 🟦 | [**Spartan**](https://github.com/KunalDSoni/Spartan) | OpenSale: sales CRM with AI lead scoring, a RAG copilot and follow-up automation. | 3 months ago |
-| 🟧 | [**diligenceos-demo**](https://github.com/KunalDSoni/diligenceos-demo) | DiligenceOS - Bookkeeping & Accounting Services Demo Website | 3 months ago |
-<!-- SHIPPING:END -->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/div-timeline-dark.svg">
   <img alt="git log" src="./assets/div-timeline-light.svg" width="100%">
@@ -778,6 +760,6 @@ gitGraph
 > [!TIP]
 > Browsing my repos? Press <kbd>.</kbd> on any of them to open the code in VS Code in your browser, or <kbd>t</kbd> to jump to any file.
 
-<p align="center"><sub>This page rebuilds itself every morning · last refreshed <!-- UPDATED -->08 Dec 2026, 16:27 UTC<!-- /UPDATED --></sub></p>
+<p align="center"><sub>This page rebuilds itself every morning · last refreshed <!-- UPDATED -->08 Dec 2026, 16:33 UTC<!-- /UPDATED --></sub></p>
 
 [^figures]: Product metrics are as published by each company or on my site, and describe the products I worked on, not me alone.

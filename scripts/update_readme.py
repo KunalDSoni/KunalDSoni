@@ -99,14 +99,14 @@ def shipping_block():
 
 def main():
     text = README.read_text()
-    block = shipping_block()
-    text = re.sub(r"(<!-- SHIPPING:START -->\n).*?(\n<!-- SHIPPING:END -->)",
-                  lambda m: m.group(1) + block + m.group(2), text, flags=re.S)
+    if "<!-- SHIPPING:START -->" in text:  # optional section; only filled when present
+        block = shipping_block()
+        text = re.sub(r"(<!-- SHIPPING:START -->\n).*?(\n<!-- SHIPPING:END -->)",
+                      lambda m: m.group(1) + block + m.group(2), text, flags=re.S)
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%d %b %Y, %H:%M UTC")
     text = re.sub(r"(<!-- UPDATED -->).*?(<!-- /UPDATED -->)",
                   lambda m: f"{m.group(1)}{stamp}{m.group(2)}", text)
     README.write_text(text)
-    print(block)
 
 
 if __name__ == "__main__":

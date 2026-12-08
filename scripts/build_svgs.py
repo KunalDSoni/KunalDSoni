@@ -23,8 +23,9 @@ MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',m
 HUB = ("ABU DHABI", 600, 170)
 ROUTES = [  # label, x, y  (a stylised corridor map, not geography)
     ("LONDON", 470, 82), ("NEW YORK", 130, 110), ("MIAMI", 175, 205),
-    ("CAIRO", 485, 205), ("KARACHI", 730, 120), ("MUMBAI", 790, 205),
-    ("AHMEDABAD", 760, 70), ("MANILA", 1010, 150), ("DHAKA", 900, 92),
+    ("SPAIN", 330, 150), ("CAIRO", 485, 205), ("UKRAINE", 560, 52),
+    ("DUBAI", 700, 150), ("MUMBAI", 790, 205), ("AHMEDABAD", 760, 70),
+    ("CHINA", 1040, 110),
 ]
 TICKER = ("1.5M+ TRANSFERS / MONTH  ·  $1.5B+ PAYMENT VOLUME  ·  150+ COUNTRIES  ·  "
           "5.1M+ MERCHANTS ONBOARDED  ·  250K+ US SMALL BUSINESSES  ·  50K+ WORKERS PAID  ·  "

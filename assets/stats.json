@@ -4,7 +4,7 @@
     "CSS": 398598,
     "JavaScript": 340467,
     "Java": 63896,
-    "HTML": 8174216,
+    "HTML": 8176463,
     "PHP": 9711,
     "Shell": 14693,
     "Astro": 74966,
@@ -13,5 +13,5 @@
     "Makefile": 388,
     "HCL": 16295
   },
-  "contributions_last_year": 713
+  "contributions_last_year": 690
 }

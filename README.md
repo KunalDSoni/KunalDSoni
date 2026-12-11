@@ -2,7 +2,6 @@
   Hello, curious engineer. You opened the raw file, so here's the map:
     assets/*.svg            hand-built animated artwork (scripts/build_svgs.py), light + dark
     assets/allocation-*.svg rebuilt daily from the GitHub API (scripts/build_live.py)
-    assets/skyline.stl      my last year of contributions as a 3D model, rebuilt daily
   Everything runs from .github/workflows/refresh.yml. Say hi on LinkedIn: in/kunaldsoni
 -->
 
@@ -90,7 +89,6 @@ Selenium plus vector embeddings to grade chatbot answers on meaning, not exact t
   <img alt="Portfolio allocation: share of code by language across my public repos, rebuilt daily" src="./assets/allocation-light.svg" width="100%">
 </picture>
 
-<p align="center"><sub>🏙️ Want the last year in 3D? Open <a href="./assets/skyline.stl"><b>my contribution skyline</b></a>. GitHub renders it as a model you can spin.</sub></p>
 
 <a id="toolbox"></a>
 

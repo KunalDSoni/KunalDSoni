@@ -1,6 +1,7 @@
 <!--
   Hello, curious engineer. You opened the raw file, so here's the map:
     assets/*.svg            hand-built animated artwork (scripts/build_svgs.py), light + dark
+    assets/tiles/*.png      uniform logo tiles for the Toolbox (scripts/build_tiles.py)
     assets/allocation-*.svg rebuilt daily from the GitHub API (scripts/build_live.py)
   Everything runs from .github/workflows/refresh.yml. Say hi on LinkedIn: in/kunaldsoni
 -->
@@ -97,134 +98,139 @@ Selenium plus vector embeddings to grade chatbot answers on meaning, not exact t
   <img alt="Toolbox" src="./assets/div-stack-light.svg" width="100%">
 </picture>
 
-<h4>AI agents</h4>
-<p>
-  <a href="https://claude.com/product/claude-code"><img src="./assets/tools/claude-code.png" alt="Claude" title="Claude" width="40" height="40"></a>
-  <a href="https://openai.com/codex/"><img src="./assets/tools/codex.png" alt="Codex" title="Codex" width="40" height="40"></a>
-  <a href="https://cursor.com/"><img src="./assets/tools/cursor.png" alt="Cursor" title="Cursor" width="40" height="40"></a>
-  <a href="https://openclaw.ai/"><img src="./assets/tools/openclaw.png" alt="OpenClaw" title="OpenClaw" width="40" height="40"></a>
-  <a href="https://chatgpt.com/"><img src="./assets/tools/chatgpt.png" alt="ChatGPT" title="ChatGPT" width="40" height="40"></a>
-  <a href="https://grok.com/"><img src="./assets/tools/grok.png" alt="Grok" title="Grok" width="40" height="40"></a>
-  <a href="https://github.com/features/copilot"><img src="./assets/tools/copilot.png" alt="GitHub Copilot" title="GitHub Copilot" width="40" height="40"></a>
-  <a href="https://opencode.ai/"><img src="./assets/tools/opencode.png" alt="OpenCode" title="OpenCode" width="40" height="40"></a>
-  <a href="https://www.deepseek.com/"><img src="./assets/tools/deepseek.png" alt="DeepSeek" title="DeepSeek" width="40" height="40"></a>
-  <a href="https://gemini.google.com/"><img src="./assets/tools/gemini.png" alt="Gemini" title="Gemini" width="40" height="40"></a>
-</p>
-
-<h4>Languages</h4>
-<p>
-  <a href="https://dev.java/"><img src="./assets/tools/java.png" alt="Java" title="Java" width="40" height="40"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/tools/javascript.svg" alt="JavaScript" title="JavaScript" width="40" height="40"></a>
-  <a href="https://www.typescriptlang.org/"><img src="./assets/tools/typescript.svg" alt="TypeScript" title="TypeScript" width="40" height="40"></a>
-  <a href="https://www.python.org/"><img src="./assets/tools/python.svg" alt="Python" title="Python" width="40" height="40"></a>
-  <a href="https://go.dev/"><img src="./assets/tools/go.svg" alt="Go" title="Go" width="40" height="40"></a>
-</p>
-
-<h4>Engineering tools</h4>
-<p>
-  <a href="https://www.selenium.dev/"><img src="./assets/tools/selenium.png" alt="Selenium" title="Selenium" width="40" height="40"></a>
-  <a href="https://appium.io/"><img src="./assets/tools/appium.png" alt="Appium" title="Appium" width="40" height="40"></a>
-  <a href="https://maestro.dev/"><img src="./assets/tools/maestro.svg" alt="Maestro" title="Maestro" width="40" height="40"></a>
-  <a href="https://playwright.dev/"><img src="./assets/tools/playwright.png" alt="Playwright" title="Playwright" width="40" height="40"></a>
-  <a href="https://www.postman.com/"><img src="./assets/tools/postman.png" alt="Postman" title="Postman" width="40" height="40"></a>
-  <a href="https://jmeter.apache.org/"><img src="./assets/tools/jmeter.png" alt="JMeter" title="JMeter" width="40" height="40"></a>
-  <a href="https://www.testrail.com/"><img src="./assets/tools/testrail.png" alt="TestRail" title="TestRail" width="40" height="40"></a>
-  <a href="https://www.browserstack.com/"><img src="./assets/tools/browserstack.png" alt="BrowserStack" title="BrowserStack" width="40" height="40"></a>
-  <a href="https://www.cypress.io/"><img src="./assets/tools/cypress.svg" alt="Cypress" title="Cypress" width="40" height="40"></a>
-  <a href="https://junit.org/"><img src="./assets/tools/junit.svg" alt="JUnit" title="JUnit" width="40" height="40"></a>
-  <a href="https://k6.io/"><img src="./assets/tools/k6.svg" alt="k6" title="k6" width="40" height="40"></a>
-  <a href="https://gatling.io/"><img src="./assets/tools/gatling.svg" alt="Gatling" title="Gatling" width="40" height="40"></a>
-  <a href="https://www.charlesproxy.com/"><img src="./assets/tools/charles.svg" alt="Charles Proxy" title="Charles Proxy" width="40" height="40"></a>
-  <a href="https://developer.android.com/studio"><img src="./assets/tools/androidstudio.svg" alt="Android Studio" title="Android Studio" width="40" height="40"></a>
-  <a href="https://developer.apple.com/xcode/"><img src="./assets/tools/xcode.svg" alt="Xcode" title="Xcode" width="40" height="40"></a>
-  <a href="https://swagger.io/"><img src="./assets/tools/swagger.svg" alt="Swagger" title="Swagger" width="40" height="40"></a>
-  <a href="https://www.openapis.org/"><img src="./assets/tools/openapi.svg" alt="OpenAPI" title="OpenAPI" width="40" height="40"></a>
-</p>
-
-<h4>Product & collaboration</h4>
-<p>
-  <a href="https://www.atlassian.com/software/jira"><img src="./assets/tools/jira.svg" alt="Jira" title="Jira" width="40" height="40"></a>
-  <a href="https://www.atlassian.com/software/confluence"><img src="./assets/tools/confluence.svg" alt="Confluence" title="Confluence" width="40" height="40"></a>
-  <a href="https://mixpanel.com/"><img src="./assets/tools/mixpanel.svg" alt="Mixpanel" title="Mixpanel" width="40" height="40"></a>
-  <a href="https://amplitude.com/"><img src="./assets/tools/amplitude.svg" alt="Amplitude" title="Amplitude" width="40" height="40"></a>
-  <a href="https://www.notion.com/"><img src="./assets/tools/notion.svg" alt="Notion" title="Notion" width="40" height="40"></a>
-  <a href="https://miro.com/"><img src="./assets/tools/miro.svg" alt="Miro" title="Miro" width="40" height="40"></a>
-  <a href="https://slack.com/"><img src="./assets/tools/slack.svg" alt="Slack" title="Slack" width="40" height="40"></a>
-  <a href="https://www.hotjar.com/"><img src="./assets/tools/hotjar.svg" alt="Hotjar" title="Hotjar" width="40" height="40"></a>
-  <a href="https://marketingplatform.google.com/about/analytics/"><img src="./assets/tools/googleanalytics.svg" alt="Google Analytics" title="Google Analytics" width="40" height="40"></a>
-</p>
-
-<h4>Design</h4>
-<p>
-  <a href="https://www.figma.com/"><img src="./assets/tools/figma.png" alt="Figma" title="Figma" width="40" height="40"></a>
-  <a href="https://www.canva.com/"><img src="./assets/tools/canva.png" alt="Canva" title="Canva" width="40" height="40"></a>
-</p>
-
-<h4>Databases</h4>
-<p>
-  <a href="https://www.postgresql.org/"><img src="./assets/tools/postgresql.png" alt="PostgreSQL" title="PostgreSQL" width="40" height="40"></a>
-  <a href="https://redis.io/"><img src="./assets/tools/redis.svg" alt="Redis" title="Redis" width="40" height="40"></a>
-  <a href="https://www.elastic.co/"><img src="./assets/tools/elasticsearch.svg" alt="Elasticsearch" title="Elasticsearch" width="40" height="40"></a>
-  <a href="https://dbeaver.io/"><img src="./assets/tools/dbeaver.png" alt="DBeaver" title="DBeaver" width="40" height="40"></a>
-</p>
-
-<h4>Cloud & DevOps</h4>
-<p>
-  <a href="https://www.jenkins.io/"><img src="./assets/tools/jenkins.png" alt="Jenkins" title="Jenkins" width="40" height="40"></a>
-  <a href="https://git-scm.com/"><img src="./assets/tools/git.svg" alt="Git" title="Git" width="40" height="40"></a>
-  <a href="https://www.docker.com/"><img src="./assets/tools/docker.png" alt="Docker" title="Docker" width="40" height="40"></a>
-  <a href="https://grafana.com/"><img src="./assets/tools/grafana.svg" alt="Grafana" title="Grafana" width="40" height="40"></a>
-  <a href="https://www.elastic.co/kibana"><img src="./assets/tools/kibana.svg" alt="Kibana" title="Kibana" width="40" height="40"></a>
-  <a href="https://aws.amazon.com/"><img src="./assets/tools/aws.png" alt="AWS" title="AWS" width="40" height="40"></a>
-  <a href="https://cloud.google.com/"><img src="./assets/tools/googlecloud.png" alt="Google Cloud" title="Google Cloud" width="40" height="40"></a>
-  <a href="https://firebase.google.com/"><img src="./assets/tools/firebase.svg" alt="Firebase" title="Firebase" width="40" height="40"></a>
-  <a href="https://azure.microsoft.com/"><img src="./assets/tools/azure.svg" alt="Azure" title="Azure" width="40" height="40"></a>
-  <a href="https://www.cloudflare.com/"><img src="./assets/tools/cloudflare.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40"></a>
-  <a href="https://www.rabbitmq.com/"><img src="./assets/tools/rabbitmq.png" alt="RabbitMQ" title="RabbitMQ" width="40" height="40"></a>
-  <a href="https://github.com/features/actions"><img src="./assets/tools/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40"></a>
-  <a href="https://kubernetes.io/"><img src="./assets/tools/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="40" height="40"></a>
-  <a href="https://www.terraform.io/"><img src="./assets/tools/terraform.svg" alt="Terraform" title="Terraform" width="40" height="40"></a>
-  <a href="https://www.datadoghq.com/"><img src="./assets/tools/datadog.svg" alt="Datadog" title="Datadog" width="40" height="40"></a>
-  <a href="https://sentry.io/"><img src="./assets/tools/sentry.svg" alt="Sentry" title="Sentry" width="40" height="40"></a>
-  <a href="https://firebase.google.com/products/crashlytics"><img src="./assets/tools/crashlytics.svg" alt="Firebase Crashlytics" title="Firebase Crashlytics" width="40" height="40"></a>
-</p>
-
-<h4>AI & ML</h4>
-<p>
-  <a href="https://www.langchain.com/"><img src="./assets/tools/langchain.png" alt="LangChain" title="LangChain" width="40" height="40"></a>
-  <a href="https://www.langchain.com/langsmith"><img src="./assets/tools/langchain.png" alt="LangSmith" title="LangSmith" width="40" height="40"></a>
-  <a href="https://www.llamaindex.ai/"><img src="./assets/tools/llamaindex.png" alt="LlamaIndex" title="LlamaIndex" width="40" height="40"></a>
-  <a href="https://huggingface.co/"><img src="./assets/tools/huggingface.png" alt="Hugging Face" title="Hugging Face" width="40" height="40"></a>
-</p>
-
-<h4>Ethical hacking</h4>
-<p>
-  <a href="https://portswigger.net/burp"><img src="./assets/tools/burpsuite.png" alt="Burp Suite" title="Burp Suite" width="40" height="40"></a>
-  <a href="https://www.kali.org/"><img src="./assets/tools/kali.png" alt="Kali Linux" title="Kali Linux" width="40" height="40"></a>
-  <a href="https://www.metasploit.com/"><img src="./assets/tools/metasploit.png" alt="Metasploit" title="Metasploit" width="40" height="40"></a>
-  <a href="https://nmap.org/"><img src="./assets/tools/nmap.png" alt="Nmap" title="Nmap" width="40" height="40"></a>
-  <a href="https://www.wireshark.org/"><img src="./assets/tools/wireshark.svg" alt="Wireshark" title="Wireshark" width="40" height="40"></a>
-  <a href="https://www.zaproxy.org/"><img src="./assets/tools/zap.svg" alt="OWASP ZAP" title="OWASP ZAP" width="40" height="40"></a>
-  <a href="https://sqlmap.org/"><img src="./assets/tools/sqlmap.png" alt="SQLmap" title="SQLmap" width="40" height="40"></a>
-</p>
-
-<h4>Fraud & AML</h4>
-<p>
-  <a href="https://castle.io/"><img src="./assets/tools/castle.png" alt="Castle" title="Castle" width="40" height="40"></a>
-  <a href="https://www.alloy.com/"><img src="./assets/tools/alloy.png" alt="Alloy" title="Alloy" width="40" height="40"></a>
-  <a href="https://www.socure.com/"><img src="./assets/tools/socure.png" alt="Socure" title="Socure" width="40" height="40"></a>
-</p>
-
-<h4>Payments</h4>
-<p>
-  <a href="https://stripe.com/"><img src="./assets/tools/stripe.svg" alt="Stripe" title="Stripe" width="40" height="40"></a>
-</p>
-
-<h4>Web3</h4>
-<p>
-  <a href="https://metamask.io/"><img src="./assets/tools/metamask.svg" alt="MetaMask" title="MetaMask" width="40" height="40"></a>
-  <a href="https://hardhat.org/"><img src="./assets/tools/hardhat.svg" alt="Hardhat" title="Hardhat" width="40" height="40"></a>
-</p>
+<table>
+<tr>
+  <td align="right"><sub><b>AI&nbsp;AGENTS</b></sub></td>
+  <td>
+    <a href="https://claude.com/product/claude-code"><img src="./assets/tiles/claude-code.png" alt="Claude" title="Claude" width="32" height="32"></a>
+    <a href="https://openai.com/codex/"><img src="./assets/tiles/codex.png" alt="Codex" title="Codex" width="32" height="32"></a>
+    <a href="https://cursor.com/"><img src="./assets/tiles/cursor.png" alt="Cursor" title="Cursor" width="32" height="32"></a>
+    <a href="https://openclaw.ai/"><img src="./assets/tiles/openclaw.png" alt="OpenClaw" title="OpenClaw" width="32" height="32"></a>
+    <a href="https://chatgpt.com/"><img src="./assets/tiles/chatgpt.png" alt="ChatGPT" title="ChatGPT" width="32" height="32"></a>
+    <a href="https://grok.com/"><img src="./assets/tiles/grok.png" alt="Grok" title="Grok" width="32" height="32"></a>
+    <a href="https://github.com/features/copilot"><img src="./assets/tiles/copilot.png" alt="GitHub Copilot" title="GitHub Copilot" width="32" height="32"></a>
+    <a href="https://opencode.ai/"><img src="./assets/tiles/opencode.png" alt="OpenCode" title="OpenCode" width="32" height="32"></a>
+    <a href="https://www.deepseek.com/"><img src="./assets/tiles/deepseek.png" alt="DeepSeek" title="DeepSeek" width="32" height="32"></a>
+    <a href="https://gemini.google.com/"><img src="./assets/tiles/gemini.png" alt="Gemini" title="Gemini" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
+  <td align="right"><sub><b>LANGUAGES</b></sub></td>
+  <td>
+    <a href="https://dev.java/"><img src="./assets/tiles/java.png" alt="Java" title="Java" width="32" height="32"></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/tiles/javascript.png" alt="JavaScript" title="JavaScript" width="32" height="32"></a>
+    <a href="https://www.typescriptlang.org/"><img src="./assets/tiles/typescript.png" alt="TypeScript" title="TypeScript" width="32" height="32"></a>
+    <a href="https://www.python.org/"><img src="./assets/tiles/python.png" alt="Python" title="Python" width="32" height="32"></a>
+    <a href="https://go.dev/"><img src="./assets/tiles/go.png" alt="Go" title="Go" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
+  <td align="right"><sub><b>ENGINEERING</b></sub></td>
+  <td>
+    <a href="https://www.selenium.dev/"><img src="./assets/tiles/selenium.png" alt="Selenium" title="Selenium" width="32" height="32"></a>
+    <a href="https://appium.io/"><img src="./assets/tiles/appium.png" alt="Appium" title="Appium" width="32" height="32"></a>
+    <a href="https://maestro.dev/"><img src="./assets/tiles/maestro.png" alt="Maestro" title="Maestro" width="32" height="32"></a>
+    <a href="https://playwright.dev/"><img src="./assets/tiles/playwright.png" alt="Playwright" title="Playwright" width="32" height="32"></a>
+    <a href="https://www.postman.com/"><img src="./assets/tiles/postman.png" alt="Postman" title="Postman" width="32" height="32"></a>
+    <a href="https://jmeter.apache.org/"><img src="./assets/tiles/jmeter.png" alt="JMeter" title="JMeter" width="32" height="32"></a>
+    <a href="https://www.testrail.com/"><img src="./assets/tiles/testrail.png" alt="TestRail" title="TestRail" width="32" height="32"></a>
+    <a href="https://www.browserstack.com/"><img src="./assets/tiles/browserstack.png" alt="BrowserStack" title="BrowserStack" width="32" height="32"></a>
+    <a href="https://www.cypress.io/"><img src="./assets/tiles/cypress.png" alt="Cypress" title="Cypress" width="32" height="32"></a>
+    <a href="https://junit.org/"><img src="./assets/tiles/junit.png" alt="JUnit" title="JUnit" width="32" height="32"></a>
+    <a href="https://k6.io/"><img src="./assets/tiles/k6.png" alt="k6" title="k6" width="32" height="32"></a>
+    <a href="https://gatling.io/"><img src="./assets/tiles/gatling.png" alt="Gatling" title="Gatling" width="32" height="32"></a>
+    <a href="https://www.charlesproxy.com/"><img src="./assets/tiles/charles.png" alt="Charles Proxy" title="Charles Proxy" width="32" height="32"></a>
+    <a href="https://developer.android.com/studio"><img src="./assets/tiles/androidstudio.png" alt="Android Studio" title="Android Studio" width="32" height="32"></a>
+    <a href="https://developer.apple.com/xcode/"><img src="./assets/tiles/xcode.png" alt="Xcode" title="Xcode" width="32" height="32"></a>
+    <a href="https://swagger.io/"><img src="./assets/tiles/swagger.png" alt="Swagger" title="Swagger" width="32" height="32"></a>
+    <a href="https://www.openapis.org/"><img src="./assets/tiles/openapi.png" alt="OpenAPI" title="OpenAPI" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
+  <td align="right"><sub><b>PRODUCT&nbsp;&amp;&nbsp;DESIGN</b></sub></td>
+  <td>
+    <a href="https://www.atlassian.com/software/jira"><img src="./assets/tiles/jira.png" alt="Jira" title="Jira" width="32" height="32"></a>
+    <a href="https://www.atlassian.com/software/confluence"><img src="./assets/tiles/confluence.png" alt="Confluence" title="Confluence" width="32" height="32"></a>
+    <a href="https://mixpanel.com/"><img src="./assets/tiles/mixpanel.png" alt="Mixpanel" title="Mixpanel" width="32" height="32"></a>
+    <a href="https://amplitude.com/"><img src="./assets/tiles/amplitude.png" alt="Amplitude" title="Amplitude" width="32" height="32"></a>
+    <a href="https://www.notion.com/"><img src="./assets/tiles/notion.png" alt="Notion" title="Notion" width="32" height="32"></a>
+    <a href="https://miro.com/"><img src="./assets/tiles/miro.png" alt="Miro" title="Miro" width="32" height="32"></a>
+    <a href="https://slack.com/"><img src="./assets/tiles/slack.png" alt="Slack" title="Slack" width="32" height="32"></a>
+    <a href="https://www.hotjar.com/"><img src="./assets/tiles/hotjar.png" alt="Hotjar" title="Hotjar" width="32" height="32"></a>
+    <a href="https://marketingplatform.google.com/about/analytics/"><img src="./assets/tiles/googleanalytics.png" alt="Google Analytics" title="Google Analytics" width="32" height="32"></a>
+    <a href="https://www.figma.com/"><img src="./assets/tiles/figma.png" alt="Figma" title="Figma" width="32" height="32"></a>
+    <a href="https://www.canva.com/"><img src="./assets/tiles/canva.png" alt="Canva" title="Canva" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
+  <td align="right"><sub><b>DATABASES</b></sub></td>
+  <td>
+    <a href="https://www.postgresql.org/"><img src="./assets/tiles/postgresql.png" alt="PostgreSQL" title="PostgreSQL" width="32" height="32"></a>
+    <a href="https://redis.io/"><img src="./assets/tiles/redis.png" alt="Redis" title="Redis" width="32" height="32"></a>
+    <a href="https://www.elastic.co/"><img src="./assets/tiles/elasticsearch.png" alt="Elasticsearch" title="Elasticsearch" width="32" height="32"></a>
+    <a href="https://dbeaver.io/"><img src="./assets/tiles/dbeaver.png" alt="DBeaver" title="DBeaver" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
+  <td align="right"><sub><b>CLOUD&nbsp;&amp;&nbsp;DEVOPS</b></sub></td>
+  <td>
+    <a href="https://www.jenkins.io/"><img src="./assets/tiles/jenkins.png" alt="Jenkins" title="Jenkins" width="32" height="32"></a>
+    <a href="https://git-scm.com/"><img src="./assets/tiles/git.png" alt="Git" title="Git" width="32" height="32"></a>
+    <a href="https://www.docker.com/"><img src="./assets/tiles/docker.png" alt="Docker" title="Docker" width="32" height="32"></a>
+    <a href="https://grafana.com/"><img src="./assets/tiles/grafana.png" alt="Grafana" title="Grafana" width="32" height="32"></a>
+    <a href="https://www.elastic.co/kibana"><img src="./assets/tiles/kibana.png" alt="Kibana" title="Kibana" width="32" height="32"></a>
+    <a href="https://aws.amazon.com/"><img src="./assets/tiles/aws.png" alt="AWS" title="AWS" width="32" height="32"></a>
+    <a href="https://cloud.google.com/"><img src="./assets/tiles/googlecloud.png" alt="Google Cloud" title="Google Cloud" width="32" height="32"></a>
+    <a href="https://firebase.google.com/"><img src="./assets/tiles/firebase.png" alt="Firebase" title="Firebase" width="32" height="32"></a>
+    <a href="https://azure.microsoft.com/"><img src="./assets/tiles/azure.png" alt="Azure" title="Azure" width="32" height="32"></a>
+    <a href="https://www.cloudflare.com/"><img src="./assets/tiles/cloudflare.png" alt="Cloudflare" title="Cloudflare" width="32" height="32"></a>
+    <a href="https://www.rabbitmq.com/"><img src="./assets/tiles/rabbitmq.png" alt="RabbitMQ" title="RabbitMQ" width="32" height="32"></a>
+    <a href="https://github.com/features/actions"><img src="./assets/tiles/githubactions.png" alt="GitHub Actions" title="GitHub Actions" width="32" height="32"></a>
+    <a href="https://kubernetes.io/"><img src="./assets/tiles/kubernetes.png" alt="Kubernetes" title="Kubernetes" width="32" height="32"></a>
+    <a href="https://www.terraform.io/"><img src="./assets/tiles/terraform.png" alt="Terraform" title="Terraform" width="32" height="32"></a>
+    <a href="https://www.datadoghq.com/"><img src="./assets/tiles/datadog.png" alt="Datadog" title="Datadog" width="32" height="32"></a>
+    <a href="https://sentry.io/"><img src="./assets/tiles/sentry.png" alt="Sentry" title="Sentry" width="32" height="32"></a>
+    <a href="https://firebase.google.com/products/crashlytics"><img src="./assets/tiles/crashlytics.png" alt="Firebase Crashlytics" title="Firebase Crashlytics" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
+  <td align="right"><sub><b>AI&nbsp;&amp;&nbsp;ML</b></sub></td>
+  <td>
+    <a href="https://www.langchain.com/"><img src="./assets/tiles/langchain.png" alt="LangChain" title="LangChain" width="32" height="32"></a>
+    <a href="https://www.langchain.com/langsmith"><img src="./assets/tiles/langchain.png" alt="LangSmith" title="LangSmith" width="32" height="32"></a>
+    <a href="https://www.llamaindex.ai/"><img src="./assets/tiles/llamaindex.png" alt="LlamaIndex" title="LlamaIndex" width="32" height="32"></a>
+    <a href="https://huggingface.co/"><img src="./assets/tiles/huggingface.png" alt="Hugging Face" title="Hugging Face" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
+  <td align="right"><sub><b>ETHICAL&nbsp;HACKING</b></sub></td>
+  <td>
+    <a href="https://portswigger.net/burp"><img src="./assets/tiles/burpsuite.png" alt="Burp Suite" title="Burp Suite" width="32" height="32"></a>
+    <a href="https://www.kali.org/"><img src="./assets/tiles/kali.png" alt="Kali Linux" title="Kali Linux" width="32" height="32"></a>
+    <a href="https://www.metasploit.com/"><img src="./assets/tiles/metasploit.png" alt="Metasploit" title="Metasploit" width="32" height="32"></a>
+    <a href="https://nmap.org/"><img src="./assets/tiles/nmap.png" alt="Nmap" title="Nmap" width="32" height="32"></a>
+    <a href="https://www.wireshark.org/"><img src="./assets/tiles/wireshark.png" alt="Wireshark" title="Wireshark" width="32" height="32"></a>
+    <a href="https://www.zaproxy.org/"><img src="./assets/tiles/zap.png" alt="OWASP ZAP" title="OWASP ZAP" width="32" height="32"></a>
+    <a href="https://sqlmap.org/"><img src="./assets/tiles/sqlmap.png" alt="SQLmap" title="SQLmap" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
+  <td align="right"><sub><b>PAYMENTS&nbsp;&amp;&nbsp;RISK</b></sub></td>
+  <td>
+    <a href="https://stripe.com/"><img src="./assets/tiles/stripe.png" alt="Stripe" title="Stripe" width="32" height="32"></a>
+    <a href="https://castle.io/"><img src="./assets/tiles/castle.png" alt="Castle" title="Castle" width="32" height="32"></a>
+    <a href="https://www.alloy.com/"><img src="./assets/tiles/alloy.png" alt="Alloy" title="Alloy" width="32" height="32"></a>
+    <a href="https://www.socure.com/"><img src="./assets/tiles/socure.png" alt="Socure" title="Socure" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
+  <td align="right"><sub><b>WEB3</b></sub></td>
+  <td>
+    <a href="https://metamask.io/"><img src="./assets/tiles/metamask.png" alt="MetaMask" title="MetaMask" width="32" height="32"></a>
+    <a href="https://hardhat.org/"><img src="./assets/tiles/hardhat.png" alt="Hardhat" title="Hardhat" width="32" height="32"></a>
+  </td>
+</tr>
+</table>
 
 <a id="hello"></a>
 

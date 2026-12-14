@@ -241,5 +241,5 @@ Selenium plus vector embeddings to grade chatbot answers on meaning, not exact t
 
 <p align="center">
   Talk to me about <b>payments, remittance, payroll</b> or <b>building products with AI agents</b>.<br>
-  The fastest way is <a href="https://www.linkedin.com/in/kunaldsoni/">LinkedIn</a>.
+  You can contact me through <a href="https://kunaldsoni.github.io/">kunaldsoni.github.io</a> or on <a href="https://www.linkedin.com/in/kunaldsoni/">LinkedIn</a>.
 </p>

@@ -61,13 +61,6 @@ Live FX into 16 currencies and LRS-aware outward remittance for India's travel t
 <tr>
 <td valign="top">
 
-**[OpenGrowth AI](https://github.com/KunalDSoni/AIGrowth)**<br>
-<sub>AI · marketing</sub><br>
-An AI SEO operator that turns a site audit into five business actions, with the reasoning shown.
-
-</td>
-<td valign="top">
-
 **[GovGPT test suite](https://github.com/KunalDSoni/Selenium-llm-vector)**<br>
 <sub>AI · quality</sub><br>
 Selenium plus vector embeddings to grade chatbot answers on meaning, not exact text.

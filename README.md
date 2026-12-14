@@ -22,7 +22,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ledger-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/ledger-light.svg">
-  <img alt="Career statement. Astratech BOTIM, 2025: cross-border remittance, $1.5B+ volume, 1.5M+ transfers a month, conversion 9.7% to 18.8%. Dopay, 2022: payroll and cards, 50K+ employees. Mintoak, 2021: merchant payments for HDFC, SBI and YES Bank, 5.1M+ merchants. Novo, 2019: US business banking, 250K+ businesses. Pedagogy, 2014: exam prep, 500K+ learners, acquired by Vedantu." src="./assets/ledger-dark.svg" width="100%">
+  <img alt="Career statement. Astratech BOTIM, 2025: cross-border remittance, $1.5B+ volume, 1.5M+ transfers a month, conversion 9.7% to 18.8%. Dopay, 2022: payroll and cards, 50K+ employees. Mintoak, 2021: merchant payments for HDFC, SBI and YES Bank, 5.1M+ merchants. Novo, 2019: US business banking, 250K+ businesses. Pedagogy, 2017: exam prep, 500K+ learners, acquired by Vedantu." src="./assets/ledger-dark.svg" width="100%">
 </picture>
 
 <a id="lab"></a>

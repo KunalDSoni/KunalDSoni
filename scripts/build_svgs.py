@@ -117,7 +117,7 @@ ROWS = [  # year, place, counterparty, memo, (detail lines), figure, unit, chips
      ("ACH and wires, invoicing, reserves, payroll and credit in one account,",
       "across web, iOS and Android."),
      "250K+", "businesses", ("Web + mobile", "QuickBooks integration")),
-    ("2014", "Ahmedabad", "PEDAGOGY", "Adaptive exam prep for India's JEE and NEET students",
+    ("2017", "Ahmedabad", "PEDAGOGY", "Adaptive exam prep for India's JEE and NEET students",
      ("Exam-prep books from 12 publishers in one app, with adaptive practice,",
       "custom tests and flashcards."),
      "500K+", "learners", ("Acquired by Vedantu", "$400K seed")),
@@ -153,7 +153,7 @@ def ledger(t):
     h = foot + 70
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{h}" viewBox="0 0 1200 {h}" role="img" aria-labelledby="t d">
 <title id="t">Career statement</title>
-<desc id="d">Career shown as a detailed settled statement: Astratech BOTIM 2025, Dopay 2022, Mintoak 2021, Novo 2019 and Pedagogy 2014, with what was built and the scale of each product.</desc>
+<desc id="d">Career shown as a detailed settled statement: Astratech BOTIM 2025, Dopay 2022, Mintoak 2021, Novo 2019 and Pedagogy 2017, with what was built and the scale of each product.</desc>
 <style>
 .h{{font:800 13px {MONO};fill:{t["mute"]};letter-spacing:2.5px}}
 .yr{{font:800 16px {MONO};fill:{t["ink"]}}}
@@ -174,7 +174,7 @@ def ledger(t):
 </style>
 <rect width="1200" height="{h}" rx="18" fill="{t["panel"]}"/>
 <rect x=".5" y=".5" width="1199" height="{h-1}" rx="18" fill="none" stroke="{t["line"]}"/>
-<text x="40" y="48" class="h">STATEMENT OF WORK · 2014 → TODAY</text>
+<text x="40" y="48" class="h">STATEMENT OF WORK · 2017 → TODAY</text>
 <text x="1160" y="48" text-anchor="end" class="h">ACCOUNT · KUNALDSONI</text>
 <line x1="40" x2="1160" y1="68" y2="68" stroke="{t["ink"]}" stroke-width="1.5"/>
 <rect class="scan" x="40" y="80" width="1120" height="2" fill="{t["a"]}"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="924" viewBox="0 0 1200 924" role="img" aria-labelledby="t d">
 <title id="t">Career statement</title>
-<desc id="d">Career shown as a detailed settled statement: Astratech BOTIM 2025, Dopay 2022, Mintoak 2021, Novo 2019 and Pedagogy 2014, with what was built and the scale of each product.</desc>
+<desc id="d">Career shown as a detailed settled statement: Astratech BOTIM 2025, Dopay 2022, Mintoak 2021, Novo 2019 and Pedagogy 2017, with what was built and the scale of each product.</desc>
 <style>
 .h{font:800 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#8b949e;letter-spacing:2.5px}
 .yr{font:800 16px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#e6edf3}
@@ -21,7 +21,7 @@
 </style>
 <rect width="1200" height="924" rx="18" fill="#161b22"/>
 <rect x=".5" y=".5" width="1199" height="923" rx="18" fill="none" stroke="#30363d"/>
-<text x="40" y="48" class="h">STATEMENT OF WORK · 2014 → TODAY</text>
+<text x="40" y="48" class="h">STATEMENT OF WORK · 2017 → TODAY</text>
 <text x="1160" y="48" text-anchor="end" class="h">ACCOUNT · KUNALDSONI</text>
 <line x1="40" x2="1160" y1="68" y2="68" stroke="#e6edf3" stroke-width="1.5"/>
 <rect class="scan" x="40" y="80" width="1120" height="2" fill="#3fe0a5"/>
@@ -78,7 +78,7 @@
 <text x="46" y="16.5" text-anchor="middle" class="ok">✓ SETTLED</text></g></g>
 <line x1="40" x2="1160" y1="686" y2="686" stroke="#30363d" stroke-dasharray="2 4"/>
 </g><g>
-<text x="40" y="722" class="yr">2014</text>
+<text x="40" y="722" class="yr">2017</text>
 <text x="40" y="742" class="place">Ahmedabad</text>
 <text x="150" y="722" class="cp">PEDAGOGY</text>
 <text x="150" y="744" class="memo">Adaptive exam prep for India's JEE and NEET students</text>

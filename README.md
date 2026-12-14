@@ -73,6 +73,13 @@ An AI SEO operator that turns a site audit into five business actions, with the 
 Selenium plus vector embeddings to grade chatbot answers on meaning, not exact text.
 
 </td>
+<td valign="top">
+
+**[MBS Ventures](https://mbsventures.in/)** ↗<br>
+<sub>Group website</sub><br>
+The home of a group of 13 operating companies across 5 sectors in India, the USA and Australia, with a 20-year chronicle.
+
+</td>
 </tr>
 </table>
 

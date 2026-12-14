@@ -108,6 +108,16 @@ The home of a group of 13 operating companies across 5 sectors in India, the USA
   </td>
 </tr>
 <tr>
+  <td align="right"><sub><b>AI&nbsp;&amp;&nbsp;ML</b></sub></td>
+  <td>
+    <a href="https://www.langchain.com/"><img src="./assets/tiles/langchain.png" alt="LangChain" title="LangChain" width="32" height="32"></a>
+    <a href="https://www.langchain.com/langsmith"><img src="./assets/tiles/langchain.png" alt="LangSmith" title="LangSmith" width="32" height="32"></a>
+    <a href="https://www.llamaindex.ai/"><img src="./assets/tiles/llamaindex.png" alt="LlamaIndex" title="LlamaIndex" width="32" height="32"></a>
+    <a href="https://huggingface.co/"><img src="./assets/tiles/huggingface.png" alt="Hugging Face" title="Hugging Face" width="32" height="32"></a>
+    <a href="https://n8n.io/"><img src="./assets/tiles/n8n.png" alt="n8n" title="n8n" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
   <td align="right"><sub><b>LANGUAGES</b></sub></td>
   <td>
     <a href="https://dev.java/"><img src="./assets/tiles/java.png" alt="Java" title="Java" width="32" height="32"></a>
@@ -140,7 +150,7 @@ The home of a group of 13 operating companies across 5 sectors in India, the USA
   </td>
 </tr>
 <tr>
-  <td align="right"><sub><b>PRODUCT&nbsp;&amp;&nbsp;DESIGN</b></sub></td>
+  <td align="right"><sub><b>PRODUCT</b></sub></td>
   <td>
     <a href="https://www.atlassian.com/software/jira"><img src="./assets/tiles/jira.png" alt="Jira" title="Jira" width="32" height="32"></a>
     <a href="https://www.atlassian.com/software/confluence"><img src="./assets/tiles/confluence.png" alt="Confluence" title="Confluence" width="32" height="32"></a>
@@ -151,8 +161,6 @@ The home of a group of 13 operating companies across 5 sectors in India, the USA
     <a href="https://slack.com/"><img src="./assets/tiles/slack.png" alt="Slack" title="Slack" width="32" height="32"></a>
     <a href="https://www.hotjar.com/"><img src="./assets/tiles/hotjar.png" alt="Hotjar" title="Hotjar" width="32" height="32"></a>
     <a href="https://marketingplatform.google.com/about/analytics/"><img src="./assets/tiles/googleanalytics.png" alt="Google Analytics" title="Google Analytics" width="32" height="32"></a>
-    <a href="https://www.figma.com/"><img src="./assets/tiles/figma.png" alt="Figma" title="Figma" width="32" height="32"></a>
-    <a href="https://www.canva.com/"><img src="./assets/tiles/canva.png" alt="Canva" title="Canva" width="32" height="32"></a>
   </td>
 </tr>
 <tr>
@@ -187,12 +195,10 @@ The home of a group of 13 operating companies across 5 sectors in India, the USA
   </td>
 </tr>
 <tr>
-  <td align="right"><sub><b>AI&nbsp;&amp;&nbsp;ML</b></sub></td>
+  <td align="right"><sub><b>DESIGN</b></sub></td>
   <td>
-    <a href="https://www.langchain.com/"><img src="./assets/tiles/langchain.png" alt="LangChain" title="LangChain" width="32" height="32"></a>
-    <a href="https://www.langchain.com/langsmith"><img src="./assets/tiles/langchain.png" alt="LangSmith" title="LangSmith" width="32" height="32"></a>
-    <a href="https://www.llamaindex.ai/"><img src="./assets/tiles/llamaindex.png" alt="LlamaIndex" title="LlamaIndex" width="32" height="32"></a>
-    <a href="https://huggingface.co/"><img src="./assets/tiles/huggingface.png" alt="Hugging Face" title="Hugging Face" width="32" height="32"></a>
+    <a href="https://www.figma.com/"><img src="./assets/tiles/figma.png" alt="Figma" title="Figma" width="32" height="32"></a>
+    <a href="https://www.canva.com/"><img src="./assets/tiles/canva.png" alt="Canva" title="Canva" width="32" height="32"></a>
   </td>
 </tr>
 <tr>
@@ -208,19 +214,32 @@ The home of a group of 13 operating companies across 5 sectors in India, the USA
   </td>
 </tr>
 <tr>
-  <td align="right"><sub><b>PAYMENTS&nbsp;&amp;&nbsp;RISK</b></sub></td>
+  <td align="right"><sub><b>FRAUD&nbsp;&amp;&nbsp;AML</b></sub></td>
   <td>
-    <a href="https://stripe.com/"><img src="./assets/tiles/stripe.png" alt="Stripe" title="Stripe" width="32" height="32"></a>
     <a href="https://castle.io/"><img src="./assets/tiles/castle.png" alt="Castle" title="Castle" width="32" height="32"></a>
     <a href="https://www.alloy.com/"><img src="./assets/tiles/alloy.png" alt="Alloy" title="Alloy" width="32" height="32"></a>
     <a href="https://www.socure.com/"><img src="./assets/tiles/socure.png" alt="Socure" title="Socure" width="32" height="32"></a>
   </td>
 </tr>
 <tr>
+  <td align="right"><sub><b>PAYMENTS</b></sub></td>
+  <td>
+    <a href="https://stripe.com/"><img src="./assets/tiles/stripe.png" alt="Stripe" title="Stripe" width="32" height="32"></a>
+    <a href="https://www.afspayments.com/en"><img src="./assets/tiles/afs.png" alt="AFS" title="AFS" width="32" height="32"></a>
+    <a href="https://wise.com/"><img src="./assets/tiles/wise.png" alt="Wise" title="Wise" width="32" height="32"></a>
+    <a href="https://www.mastercard.com/"><img src="./assets/tiles/mastercard.png" alt="Mastercard" title="Mastercard" width="32" height="32"></a>
+    <a href="https://www.terrapay.com/"><img src="./assets/tiles/terrapay.png" alt="TerraPay" title="TerraPay" width="32" height="32"></a>
+    <a href="https://jinglepay.com/"><img src="./assets/tiles/jinglepay.png" alt="Jingle Pay" title="Jingle Pay" width="32" height="32"></a>
+    <a href="https://www.middlesexfederal.com/"><img src="./assets/tiles/mfs.png" alt="MFS" title="MFS" width="32" height="32"></a>
+    <a href="https://www.bank-abc.com/en/CountrySites/Egypt"><img src="./assets/tiles/bankabc.png" alt="Bank ABC" title="Bank ABC" width="32" height="32"></a>
+    <a href="https://sbi.co.in/"><img src="./assets/tiles/sbi.png" alt="SBI" title="SBI" width="32" height="32"></a>
+    <a href="https://www.yes.bank.in/"><img src="./assets/tiles/yesbank.png" alt="YES Bank" title="YES Bank" width="32" height="32"></a>
+  </td>
+</tr>
+<tr>
   <td align="right"><sub><b>WEB3</b></sub></td>
   <td>
     <a href="https://metamask.io/"><img src="./assets/tiles/metamask.png" alt="MetaMask" title="MetaMask" width="32" height="32"></a>
-    <a href="https://hardhat.org/"><img src="./assets/tiles/hardhat.png" alt="Hardhat" title="Hardhat" width="32" height="32"></a>
   </td>
 </tr>
 </table>

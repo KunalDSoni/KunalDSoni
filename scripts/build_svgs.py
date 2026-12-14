@@ -175,7 +175,6 @@ def ledger(t):
 <rect width="1200" height="{h}" rx="18" fill="{t["panel"]}"/>
 <rect x=".5" y=".5" width="1199" height="{h-1}" rx="18" fill="none" stroke="{t["line"]}"/>
 <text x="40" y="48" class="h">STATEMENT OF WORK · 2017 → TODAY</text>
-<text x="1160" y="48" text-anchor="end" class="h">ACCOUNT · KUNALDSONI</text>
 <line x1="40" x2="1160" y1="68" y2="68" stroke="{t["ink"]}" stroke-width="1.5"/>
 <rect class="scan" x="40" y="80" width="1120" height="2" fill="{t["a"]}"/>
 {"".join(rows)}

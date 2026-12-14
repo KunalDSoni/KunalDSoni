@@ -45,7 +45,7 @@ Sprints, roadmaps, customer insights, a wiki and a service desk on one self-host
 </td>
 <td width="33%" valign="top">
 
-**[OpenSale](https://open-sale.com/)** ↗ · [code](https://github.com/KunalDSoni/Spartan)<br>
+**[OpenSale](https://open-sale.com/)** ↗<br>
 <sub>Sales CRM</sub><br>
 Lead scoring with reasons, speed-to-lead routing, quotes and an approval-gated RAG copilot.
 

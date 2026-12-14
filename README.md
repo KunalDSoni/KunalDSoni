@@ -29,7 +29,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/div-lab-dark.svg">
-  <img alt="The Lab" src="./assets/div-lab-light.svg" width="100%">
+  <img alt="Lab" src="./assets/div-lab-light.svg" width="100%">
 </picture>
 
 Products I took from idea to working software on my own, with AI agents as the team.

@@ -196,7 +196,7 @@ def divider(t, label):
 <text x="600" y="26.5" text-anchor="middle" class="l">{esc(label)}</text>
 </svg>'''
 
-DIVIDERS = {"lab": "THE LAB", "stack": "TOOLBOX", "timeline": "GIT LOG", "contact": "SAY HELLO"}
+DIVIDERS = {"lab": "LAB", "stack": "TOOLBOX", "timeline": "GIT LOG", "contact": "SAY HELLO"}
 
 
 def main():

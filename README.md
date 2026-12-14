@@ -52,20 +52,13 @@ Lead scoring with reasons, speed-to-lead routing, quotes and an approval-gated R
 </td>
 <td width="33%" valign="top">
 
-**[Global Remittance](https://github.com/KunalDSoni/Remittance)**<br>
-<sub>Fintech · architecture</sub><br>
-Multi-corridor remittance blueprint and code: ledger, eventing, RBI / CBUAE / FATF / PCI DSS mapping.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
 **[Money2Abroad](https://money2abroad.com/)** ↗<br>
 <sub>Fintech · FX</sub><br>
 Live FX into 16 currencies and LRS-aware outward remittance for India's travel trade.
 
 </td>
+</tr>
+<tr>
 <td valign="top">
 
 **[OpenGrowth AI](https://github.com/KunalDSoni/AIGrowth)**<br>

@@ -1,17 +1,17 @@
 {
   "languages": {
     "TypeScript": 4532286,
-    "CSS": 407801,
-    "JavaScript": 341857,
+    "CSS": 411279,
+    "JavaScript": 341893,
     "Java": 63896,
-    "HTML": 8192262,
+    "HTML": 8195170,
     "PHP": 9711,
     "Shell": 14693,
     "Astro": 74966,
-    "Python": 5772,
+    "Python": 6131,
     "Dockerfile": 5880,
     "Makefile": 388,
     "HCL": 16295
   },
-  "contributions_last_year": 749
+  "contributions_last_year": 754
 }
